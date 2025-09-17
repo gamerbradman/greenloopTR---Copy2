@@ -1,0 +1,146 @@
+{
+  "users": {},
+  "verificationRequests": {
+    "mfn7hlvcfm0cws9of4h": {
+      "actionId": "reusable-cups",
+      "walletAddress": "LJTZASJ47WDVOB7SZCWPSWZU6YGOM6JNP3SQLPL2MXR2RYVWLFCEI3RRPU",
+      "proofFile": "proof-1758066646001-217359169.png",
+      "timestamp": "2025-09-16T23:50:46.008Z",
+      "status": "pending",
+      "id": "mfn7hlvcfm0cws9of4h"
+    },
+    "mfna4w73akzp1lcroy7": {
+      "actionId": "reusable-cups",
+      "walletAddress": "LJTZASJ47WDVOB7SZCWPSWZU6YGOM6JNP3SQLPL2MXR2RYVWLFCEI3RRPU",
+      "proofFile": "proof-1758071091708-39106728.png",
+      "timestamp": "2025-09-17T01:04:51.711Z",
+      "status": "rejected",
+      "id": "mfna4w73akzp1lcroy7"
+    },
+    "mfnaas2yn1ca6ncydb": {
+      "actionId": "public-transport",
+      "walletAddress": "LJTZASJ47WDVOB7SZCWPSWZU6YGOM6JNP3SQLPL2MXR2RYVWLFCEI3RRPU",
+      "proofFile": "proof-1758071366309-470095065.png",
+      "timestamp": "2025-09-17T01:09:26.314Z",
+      "status": "rejected",
+      "id": "mfnaas2yn1ca6ncydb"
+    },
+    "mfnajzwkawnlrset3o": {
+      "actionId": "plant-trees",
+      "walletAddress": "LJTZASJ47WDVOB7SZCWPSWZU6YGOM6JNP3SQLPL2MXR2RYVWLFCEI3RRPU",
+      "proofFile": "proof-1758071796354-977393762.png",
+      "timestamp": "2025-09-17T01:16:36.356Z",
+      "status": "rejected",
+      "id": "mfnajzwkawnlrset3o"
+    },
+    "mfnakf8n9ynianak6n5": {
+      "actionId": "use-leds",
+      "walletAddress": "LJTZASJ47WDVOB7SZCWPSWZU6YGOM6JNP3SQLPL2MXR2RYVWLFCEI3RRPU",
+      "proofFile": "proof-1758071816227-238469546.png",
+      "timestamp": "2025-09-17T01:16:56.231Z",
+      "status": "rejected",
+      "id": "mfnakf8n9ynianak6n5"
+    },
+    "mfnalzqd61varswd1g": {
+      "actionId": "use-leds",
+      "walletAddress": "LJTZASJ47WDVOB7SZCWPSWZU6YGOM6JNP3SQLPL2MXR2RYVWLFCEI3RRPU",
+      "proofFile": "proof-1758071889444-898320749.jpeg",
+      "timestamp": "2025-09-17T01:18:09.445Z",
+      "status": "rejected",
+      "id": "mfnalzqd61varswd1g"
+    },
+    "mfnb3o9tosuk4v57mte": {
+      "actionId": "plant-trees",
+      "walletAddress": "LJTZASJ47WDVOB7SZCWPSWZU6YGOM6JNP3SQLPL2MXR2RYVWLFCEI3RRPU",
+      "proofFile": "proof-1758072714399-698935805.jpeg",
+      "timestamp": "2025-09-17T01:31:54.401Z",
+      "status": "rejected",
+      "id": "mfnb3o9tosuk4v57mte"
+    },
+    "mfncf1m0u49g2q7nerl": {
+      "actionId": "plant-trees",
+      "walletAddress": "LJTZASJ47WDVOB7SZCWPSWZU6YGOM6JNP3SQLPL2MXR2RYVWLFCEI3RRPU",
+      "proofFile": "proof-1758074924514-511083543.png",
+      "timestamp": "2025-09-17T02:08:44.520Z",
+      "status": "rejected",
+      "id": "mfncf1m0u49g2q7nerl"
+    },
+    "mfnd1u3agjxla3iu5jh": {
+      "actionId": "plant-trees",
+      "walletAddress": "LJTZASJ47WDVOB7SZCWPSWZU6YGOM6JNP3SQLPL2MXR2RYVWLFCEI3RRPU",
+      "proofFile": "proof-1758075987860-325269822.jpeg",
+      "timestamp": "2025-09-17T02:26:27.862Z",
+      "status": "rejected",
+      "id": "mfnd1u3agjxla3iu5jh"
+    },
+    "mfnd43exe6sx4t1z0vl": {
+      "actionId": "plant-trees",
+      "walletAddress": "LJTZASJ47WDVOB7SZCWPSWZU6YGOM6JNP3SQLPL2MXR2RYVWLFCEI3RRPU",
+      "proofFile": "proof-1758076093255-448715607.jpeg",
+      "timestamp": "2025-09-17T02:28:13.257Z",
+      "status": "rejected",
+      "id": "mfnd43exe6sx4t1z0vl"
+    },
+    "mfngjg7zsdfex6wb5q": {
+      "actionId": "public-transport",
+      "walletAddress": "LJTZASJ47WDVOB7SZCWPSWZU6YGOM6JNP3SQLPL2MXR2RYVWLFCEI3RRPU",
+      "proofFile": "proof-1758081848528-962122783.png",
+      "timestamp": "2025-09-17T04:04:08.543Z",
+      "status": "rejected",
+      "id": "mfngjg7zsdfex6wb5q"
+    },
+    "mfnibrkbnnu1qdo4m4i": {
+      "actionId": "public-transport",
+      "walletAddress": "LJTZASJ47WDVOB7SZCWPSWZU6YGOM6JNP3SQLPL2MXR2RYVWLFCEI3RRPU",
+      "proofFile": "proof-1758084849221-536178197.png",
+      "timestamp": "2025-09-17T04:54:09.227Z",
+      "status": "rejected",
+      "id": "mfnibrkbnnu1qdo4m4i"
+    },
+    "mfning37uhtnuc57w29": {
+      "actionId": "public-transport",
+      "walletAddress": "LJTZASJ47WDVOB7SZCWPSWZU6YGOM6JNP3SQLPL2MXR2RYVWLFCEI3RRPU",
+      "proofFile": "proof-1758085394223-925412274.png",
+      "timestamp": "2025-09-17T05:03:14.227Z",
+      "status": "rejected",
+      "id": "mfning37uhtnuc57w29"
+    },
+    "mfnlb9o7e8hw17kbug": {
+      "actionId": "reusable-cups",
+      "walletAddress": "LJTZASJ47WDVOB7SZCWPSWZU6YGOM6JNP3SQLPL2MXR2RYVWLFCEI3RRPU",
+      "proofFile": "proof-1758089864881-246280079.png",
+      "timestamp": "2025-09-17T06:17:44.887Z",
+      "status": "rejected",
+      "id": "mfnlb9o7e8hw17kbug"
+    },
+    "mfnlr114wj8jmyhyjul": {
+      "actionId": "plant-trees",
+      "walletAddress": "LJTZASJ47WDVOB7SZCWPSWZU6YGOM6JNP3SQLPL2MXR2RYVWLFCEI3RRPU",
+      "proofFile": "proof-1758090600179-542321898.png",
+      "timestamp": "2025-09-17T06:30:00.184Z",
+      "status": "rejected",
+      "id": "mfnlr114wj8jmyhyjul"
+    },
+    "mfnlt0t74upn5r85uip": {
+      "actionId": "plant-trees",
+      "walletAddress": "LJTZASJ47WDVOB7SZCWPSWZU6YGOM6JNP3SQLPL2MXR2RYVWLFCEI3RRPU",
+      "proofFile": "proof-1758090693207-148879206.png",
+      "timestamp": "2025-09-17T06:31:33.211Z",
+      "status": "rejected",
+      "id": "mfnlt0t74upn5r85uip"
+    },
+    "mfnplbxv7mcta4xmwyi": {
+      "actionId": "public-transport",
+      "walletAddress": "LJTZASJ47WDVOB7SZCWPSWZU6YGOM6JNP3SQLPL2MXR2RYVWLFCEI3RRPU",
+      "proofFile": "proof-1758097052843-162740848.png",
+      "timestamp": "2025-09-17T08:17:32.851Z",
+      "status": "rejected",
+      "id": "mfnplbxv7mcta4xmwyi"
+    }
+  },
+  "metadata": {
+    "lastUpdated": "2025-09-17T08:17:42.861Z",
+    "totalUsers": 0,
+    "totalRewards": 0
+  }
+}
